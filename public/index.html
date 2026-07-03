@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Learn Dashboard</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css?v=1.2.0">
+</head>
+
+<body>
+
+    <!-- Top Navigation with Logo and Toggles -->
+    <nav class="kid-nav sticky-top mb-4">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center">
+                <i class="fas fa-rocket fa-2x text-warning me-2 animate__animated animate__bounce"></i>
+                <span class="brand-logo">Smart<span class="text-info">Kids</span></span>
+            </div>
+
+            <div class="d-flex bg-light rounded-pill p-1">
+                <a href="#learning" class="nav-pill-custom active">
+                    <i class="fas fa-gamepad me-2"></i>Learning
+                </a>
+                <a href="#analytics" class="nav-pill-custom">
+                    <i class="fas fa-chart-pie me-2"></i>Analytics
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center">
+                <div class="d-none d-md-block text-end me-3">
+                    <h6 class="mb-0 fw-bold">Little Genius</h6>
+                    <small class="text-muted">Level 1 Explorer</small>
+                </div>
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix"
+                    class="rounded-circle border border-3 border-warning" width="50" height="50" alt="Avatar">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container-fluid dashboard-container">
+
+        <!-- LEARNING VIEW -->
+        <div id="learning" class="view-section animate__animated animate__fadeIn">
+            <div class="row g-4">
+                <!-- Main Syllabus Area Full Width -->
+                <div class="col-12">
+                    <div class="syllabus-container learning-scroll-area">
+                        <h1 class="syllabus-title display-5 fw-bold">Lower Kindergarten Maths</h1>
+                        <p class="syllabus-desc">
+                            Here is a list of all of the maths skills students learn in LKG! These skills are organised
+                            into categories, and you can move your mouse over any skill name to start practising. The
+                            questions will automatically increase in difficulty as you improve!
+                        </p>
+
+                        <div class="row">
+                            <!-- Column 1 -->
+                            <div class="col-md-4">
+                                <h3 class="category-header">Shapes</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('shapes')"><span
+                                            class="skill-id">A.1</span>Name the shape</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('shapes')"><span
+                                            class="skill-id">A.2</span>Circles</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('shapes')"><span
+                                            class="skill-id">A.3</span>Squares</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('shapes')"><span
+                                            class="skill-id">A.4</span>Triangles</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('shapes')"><span
+                                            class="skill-id">A.5</span>Rectangles</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('shapes')"><span
+                                            class="skill-id">A.6</span>Circles, squares and triangles</a>
+                                </div>
+
+                                <h3 class="category-header">Count to 3</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.1</span>Learn to count - up to 3</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.2</span>Count objects - up to 3</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.3</span>Count dots - up to 3</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.4</span>Count shapes - up to 3</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.5</span>Count on ten frames - up to 3</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.6</span>Show numbers on ten frames</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">B.7</span>Represent numbers - up to 3</a>
+                                </div>
+
+                                <h3 class="category-header">Count to 5</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.1</span>Learn to count - up to 5</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.2</span>Count objects - up to 5</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.3</span>Count dots - up to 5</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.4</span>Count shapes - up to 5</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.5</span>Count on ten frames - up to 5</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.6</span>Show numbers on ten frames</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">C.7</span>Represent numbers - up to 5</a>
+                                </div>
+                            </div>
+
+                            <!-- Column 2 -->
+                            <div class="col-md-4">
+                                <h3 class="category-header">Count to 10</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.1</span>Learn to count - up to 10</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.2</span>Count objects - up to 10</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.3</span>Count dots - up to 10</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.4</span>Count shapes - up to 10</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.5</span>Count on ten frames - up to 10</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.6</span>Show numbers on ten frames</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('counting')"><span
+                                            class="skill-id">D.7</span>Represent numbers - up to 10</a>
+                                </div>
+
+                                <h3 class="category-header">Comparing</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">E.1</span>Are there enough?</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">E.2</span>More</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">E.3</span>Fewer</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">E.4</span>Fewer and more - compare</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">E.5</span>Compare in a mixed group</a>
+                                </div>
+
+                                <h3 class="category-header">Positions</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.1</span>Inside and outside</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.2</span>Above and below</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.3</span>Beside and next to</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.4</span>Left and right</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.5</span>Left, middle and right</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.6</span>Top and bottom</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">F.7</span>Top, middle and bottom</a>
+                                </div>
+                            </div>
+
+                            <!-- Column 3 -->
+                            <div class="col-md-4">
+                                <h3 class="category-header">Classify</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">G.1</span>Same</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">G.2</span>Different</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">G.3</span>Same and different</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">G.4</span>Classify shapes by colour</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">G.5</span>Classify and sort by colour</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">G.6</span>Classify and sort by shape</a>
+                                </div>
+
+                                <h3 class="category-header">Patterns</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">H.1</span>Colour patterns</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">H.2</span>Size patterns</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">H.3</span>Shape patterns</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">H.4</span>What comes next?</a>
+                                </div>
+
+                                <h3 class="category-header">Size</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">I.1</span>Long and short</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">I.2</span>Tall and short</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">I.3</span>Wide and narrow</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">I.4</span>Light and heavy</a>
+                                </div>
+
+                                <h3 class="category-header">Money</h3>
+                                <div class="skill-list">
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">J.1</span>Coin values</a>
+                                    <a href="#" class="skill-link" onclick="startActivity('quiz')"><span
+                                            class="skill-id">J.2</span>Count 1-rupee coins</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ANALYTICS VIEW -->
+        <div id="analytics" class="view-section d-none animate__animated animate__fadeIn">
+            <h2 class="mb-4 fw-bold text-dark">Your Progress 📊</h2>
+
+            <div class="row g-4">
+                <!-- Summary Cards -->
+                <div class="col-md-4">
+                    <div class="kid-card bg-info text-white h-100">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="opacity-75">Tasks Done</h5>
+                                <h1 id="stats-tasks" class="display-4 fw-bold">12</h1>
+                            </div>
+                            <i class="fas fa-check-circle fa-4x opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="kid-card bg-warning text-white h-100">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="opacity-75">Stars Earned</h5>
+                                <h1 id="stats-stars" class="display-4 fw-bold">45</h1>
+                            </div>
+                            <i class="fas fa-star fa-4x opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="kid-card bg-danger text-white h-100">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="opacity-75">Learning Time</h5>
+                                <h1 id="stats-time" class="display-4 fw-bold">2h</h1>
+                            </div>
+                            <i class="fas fa-clock fa-4x opacity-50"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simple Visual Chart -->
+                <div class="col-12">
+                    <div class="kid-card">
+                        <h4 class="mb-4">Weekly Performance</h4>
+
+                        <div class="row align-items-end" style="height: 200px;">
+                            <div class="col text-center">
+                                <div class="chart-bar-container" style="height: 150px; width: 40px; margin: auto;">
+                                    <div class="progress-bar bg-primary w-100 h-100 rounded-pill"></div>
+                                </div>
+                                <span class="fw-bold d-block mt-2">Mon</span>
+                            </div>
+                            <div class="col text-center">
+                                <div class="chart-bar-container" style="height: 100px; width: 40px; margin: auto;">
+                                    <div class="progress-bar bg-warning w-100 h-100 rounded-pill"></div>
+                                </div>
+                                <span class="fw-bold d-block mt-2">Tue</span>
+                            </div>
+                            <div class="col text-center">
+                                <div class="chart-bar-container" style="height: 180px; width: 40px; margin: auto;">
+                                    <div class="progress-bar bg-success w-100 h-100 rounded-pill"></div>
+                                </div>
+                                <span class="fw-bold d-block mt-2">Wed</span>
+                            </div>
+                            <div class="col text-center">
+                                <div class="chart-bar-container" style="height: 120px; width: 40px; margin: auto;">
+                                    <div class="progress-bar bg-info w-100 h-100 rounded-pill"></div>
+                                </div>
+                                <span class="fw-bold d-block mt-2">Thu</span>
+                            </div>
+                            <div class="col text-center">
+                                <div class="chart-bar-container" style="height: 60px; width: 40px; margin: auto;">
+                                    <div class="progress-bar bg-secondary w-100 h-100 rounded-pill"></div>
+                                </div>
+                                <span class="fw-bold d-block mt-2">Fri</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Background Elements -->
+    <div class="blob"
+        style="top: 100px; left: -50px; width: 300px; height: 300px; background: #FFD166; border-radius: 50%;">
+    </div>
+    <div class="blob"
+        style="bottom: 50px; right: -50px; width: 400px; height: 400px; background: #E2D5F8; border-radius: 50%;">
+    </div>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js?v=1.2.0"></script>
+</body>
+
+</html>

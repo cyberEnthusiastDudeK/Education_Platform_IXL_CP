@@ -1,0 +1,79 @@
+/* Syllabus Grid Styles */
+.syllabus-container {
+    background-color: #fff;
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    box-shadow: var(--shadow-soft);
+}
+
+.syllabus-title {
+    font-family: 'Fredoka', sans-serif;
+    color: #1aacc7;
+    /* Light Blue similar to image */
+    margin-bottom: 0.5rem;
+}
+
+.syllabus-desc {
+    font-family: 'Nunito', sans-serif;
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+.category-header {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.3rem;
+    color: #63a62f;
+    /* Green similar to image */
+    margin-bottom: 0.75rem;
+    margin-top: 1.5rem;
+    border-bottom: 2px solid #e0f2f1;
+    padding-bottom: 0.25rem;
+}
+
+.skill-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skill-link {
+    display: block;
+    padding: 4px 8px;
+    color: #424242;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    border-radius: 4px;
+}
+
+.skill-link:hover {
+    background-color: #e1f5fe;
+    color: #0288d1;
+    padding-left: 12px;
+}
+
+.skill-id {
+    display: inline-block;
+    width: 35px;
+    font-weight: 800;
+    color: #795548;
+    /* Brownish contrast */
+}
+
+/* Scrollable main area if content is long */
+.learning-scroll-area {
+    height: 80vh;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* Custom Scrollbar */
+.learning-scroll-area::-webkit-scrollbar {
+    width: 8px;
+}
+
+.learning-scroll-area::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+}
